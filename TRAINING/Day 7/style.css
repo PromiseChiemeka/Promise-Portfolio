@@ -1,0 +1,43 @@
+body {
+    background-color: yellow;
+}
+.main {
+    display: flex;
+    column-gap: 20px;
+}
+.main div {
+    height: 8cm;
+    width: 8cm;
+    border-radius: 20px;
+}    
+
+.box2 {
+    background-color: green;
+}
+
+.box1 {
+    background-color: magenta;
+}
+
+.box3 {
+    background-color: cyan;
+}
+
+@media only screen and (max-width: 770px) {
+    body {
+        background-color: blue;
+    }
+    .main {
+        flex-direction: column;
+        row-gap: 20px;
+    }
+    .main div {
+        width: 100%;
+    }
+}
+
+@media only screen and (min-width: 1000px) and (max-width: 2000px) {
+     body {
+        background-color: green;
+    }
+}

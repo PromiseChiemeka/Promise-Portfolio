@@ -1,0 +1,29 @@
+h1 {
+    font-size: 60px;
+    text-align: center;
+    font-weight: bold;
+}
+p {
+    color:white;
+    font-weight: lighter;
+    text-align: center;
+}
+.main { 
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  list-style: circle;
+  flex-direction: row;
+}
+.image-container {
+    transition: ease-in-out;
+}
+* {
+    background-color: blue;
+}
+img:hover {
+    width: 200px;
+}
+img {
+     z-index: -1
+}

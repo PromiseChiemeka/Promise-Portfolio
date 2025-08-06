@@ -1,0 +1,33 @@
+.box {
+    background: green;
+    /* height: 300px; */
+    width: fit-content;
+    /* margin: auto; */
+    margin: 40px 10px 40px 100px;
+    padding: 40px;
+    outline: 5px solid yellow;
+    border: 5px solid blue;
+}
+p {
+    text-indent: 50px;
+    text-transform: uppercase;
+    text-decoration: underline;
+    /* letter-spacing: 20px; */
+    word-spacing: 20px;
+}
+#id {
+    background-color: blue;
+    height: 300px;
+    width: 300px;
+    margin: 20px 30px 20px 30px;
+    padding: 40px;
+}
+
+ol {
+    list-style-position: inside;
+    display: flex;
+}
+
+ol li {
+    list-style-type: lower-greek;
+}

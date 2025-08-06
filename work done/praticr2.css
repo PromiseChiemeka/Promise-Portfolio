@@ -1,0 +1,72 @@
+body {
+    background: radial-gradient(white,blue);
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+h1 {
+    font-size: 100px;
+    text-align: center;
+    color: #003366;
+    font-weight: bold;
+}
+.box1 {
+    background-color: white;
+    border-radius: 20px;
+    width: 300px;
+    text-align: center;
+    margin-right: 10px;
+    color: blue;
+}
+.box1 img {
+    width: 100%;
+}
+.box2 {
+    background-color: white;
+    border-radius: 20px;
+    width: 300px;
+    text-align: center;
+    margin-right: 10px;
+    color: blue;
+}
+.box2 img {
+    width: 100%;
+}
+.box3 {
+    background-color: white;
+    border-radius: 20px;
+    width: 350px;
+    text-align: center;
+    color: blue;
+}
+.box3 img {
+    width: 100%;
+}
+.whatsapp img {
+    width: 50px;
+    border-radius: 10px;
+    position: fixed;
+    margin-left: 10px;
+}
+.mac {
+    background-color: whitesmoke;
+    width: 500px;
+    margin-left: 20px;
+    padding-left: 20px;
+    padding-top: 10px;
+    
+}
+.mac ::first-letter {
+    color: green;
+    font-size: 50px;
+}
+.class {
+    font-size:50px;
+    width: 150px;
+    padding-left: 20px;
+    height: 100px;
+    position: relative;
+    background-color: red;
+}

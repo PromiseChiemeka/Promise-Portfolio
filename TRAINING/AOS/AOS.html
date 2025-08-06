@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AOS Example</title>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      height: 2000px;
+      padding-top: 500px;
+      font-family: sans-serif;
+    }
+    .box {
+      width: 300px;
+      height: 200px;
+      background-color: pink;
+      margin: 0 auto;
+      text-align: center;
+      padding-top: 50px;
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+<div class="box"></div>
+ <div data-aos="zoom-in-down">
+    Hello AOS!
+  </div>
+</div>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

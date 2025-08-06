@@ -1,0 +1,77 @@
+.main .box {
+    background-color: yellow;
+    height: 100px;
+    font-size: 100px;
+}
+
+.main .box:hover {
+    background-color: black;
+    transition: 1s;
+}
+.main + h1 {
+    font-size: 50px;
+}
+.main > p {
+    text-align: center;
+    color: white;
+    margin-top: -50px;
+    display: none;
+}
+
+.main ~ .box4 .p {
+    font-size: 90px;
+    color: red;
+}
+.links {
+    background-color: white;
+    margin-top: 20px;
+    color: green;
+}
+/* Unvisited */
+a:link {
+    color: blue;
+}
+
+/* Visited */
+a:visited {
+    color: magenta;
+}
+
+/* Hover */
+a:hover {
+    color: black;
+}
+
+a:active {
+    color: green;
+}
+.links p {
+    display: none;
+}
+.links:hover p {
+    display: block;
+}
+.mother {
+    width: 400px;
+    height:400px;
+    background-color: yellow;
+    position: relative;
+}
+.mother p:nth-child(1)::first-letter {
+    color: red;
+    font-size: 40px;
+}
+.mother::after {
+    content: "";
+    height: 100%;
+    background-color: magenta;
+    position: absolute;
+    width: 10px;
+    right: -30px;
+    top: 0;
+}
+
+::selection {
+    background-color: blue;
+    color: white;
+}

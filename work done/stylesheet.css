@@ -1,0 +1,53 @@
+.container {
+            display: flex;
+            justify-content: space-evenly;
+}
+.box {
+        width: 150px;
+        font-size: 8em;
+        text-align: center;
+        height: 150px;
+        border-radius: 50px;
+        margin: 40px 4px;
+}
+#box1 {
+    background-color: red;
+}
+#box2 {
+    background-color: blue;
+}
+#box3 {
+    background-color: yellow
+}
+#box4 {
+    background-color: green;
+}
+#box5 {
+    background-color: purple;
+}
+.name {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 90px;
+    text-align: center;
+}
+.box {
+    background-color: red;
+    display: flex;
+}
+.id {
+   display: block;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 90px; 
+}
+.box1  {
+    background-color: blue;
+    width: 150px;
+        font-size: 8em;
+        text-align: center;
+        height: 150px;
+        border-radius: 50px;
+        margin: 40px 5px;
+}

@@ -1,0 +1,37 @@
+.main {
+    background-color: red;
+    display: flex;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+
+}
+.box {
+    height: 100px;
+    width: 100px;
+
+}
+.box:nth-child(even) {
+    background-color: blue;
+}
+.box:nth-child(odd) {
+    background-color: green;
+}
+
+/* Justify content space around */
+.main2 {
+    height: 300px;
+    background-color: green;
+    justify-content: space-around;
+    display: flex;
+}
+.box2 {
+    height: 100px;
+    width: 100px;
+}
+.box2:nth-child(even) {
+    background-color: blue;
+}
+.box2:nth-child(odd) {
+    background-color: red;
+}

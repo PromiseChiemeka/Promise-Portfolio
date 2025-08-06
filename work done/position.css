@@ -1,0 +1,53 @@
+/* unvisited */
+a:link {
+    background-color: blue;
+    color: white;
+}
+a:visited {
+    color: white;
+    background-color: red;
+}
+a:hover {
+    background-color: black;
+    color:blue;
+}
+a:link {
+    background-color: magenta;
+}
+p {
+    display: none;
+}
+.link:hover p {
+    display: block;
+}
+.mother {
+    background-color: yellow;
+    height: 150px;
+    width: 200px;
+    position: relative;
+}
+.mother .p::first-line {
+  color:red;
+}
+.mother .p::first-letter{
+    font-size: 50px;
+    color: blue;
+}
+.mother ::after {
+    content: "";
+    height: 100%;
+    width: 10px;
+    background-color: green;
+    right: -20px;
+    position: absolute;
+    top: 0;
+}
+.grad {
+    width: 100px;
+    height: 100px;
+    background: red;
+    -webkit-transition: width 2s;
+    -webkit-transition-delay: 1s;
+    transition: 3s;
+    transition-delay: 1s;
+}

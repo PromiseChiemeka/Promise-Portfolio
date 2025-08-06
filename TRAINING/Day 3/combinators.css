@@ -1,0 +1,7 @@
+.main .box {
+    background-color: yellow;
+    height: 200px;
+}
+.main + h1 {
+    font-size: 50px;
+}

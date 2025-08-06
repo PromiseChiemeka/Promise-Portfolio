@@ -1,0 +1,21 @@
+Create a web page about yourself answering the following questions;
+
+= Your name
+= Add your picture
+= Add a link to your school website
+= add a button that links to one of your social media account.
+
+Please note: 
+- button MUST NOT have a border
+= Add hover effect to the buttons and links
+- link must not have any underline
+= images must not be above 800px
+- Your code must not be dirty.
+- Add style in external file.
+= combine three of your favourite colors to the website
+
+Resources
+https://w3schools.com
+https://youtube.com
+
+HAPPY CODING

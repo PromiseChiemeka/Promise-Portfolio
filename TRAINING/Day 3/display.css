@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+}
+
+.main {
+    background-color: red;
+    height: 400px;
+}
+
+.box {
+    background-color: yellow;
+    height: 80px;
+    width: 80px;
+    border-radius: 100%;
+    position: fixed;
+    top: 0;
+}
+
+.main2 {
+    background-color: rgb(29, 238, 46);
+    height: 400px;
+  
+    width: 300px;
+}
+.main3 {
+    background-color: black;
+    height: 400px;
+    width: 300px;
+      position: relative;
+    z-index: 9999;
+    margin-top: -50px;
+    margin-left: 60px;
+    color: white;
+    overflow: auto;
+}
